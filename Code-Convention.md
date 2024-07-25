@@ -1,7 +1,4 @@
-- **`jacoco` 테스트 커버리지** 70% (고려)
-- **`archunit`**
-    - 패키지명-클래스명 코드컨벤션
-    - 계층 간 의존성 테스트, 순환참조 검증
+## Code Formatting
 - **`spotless` 코드 포맷팅을 자동화**
     
     ```
@@ -24,4 +21,4 @@
 - **gradle pre-commit 생성**
     - commit 전 spotless 자동 실행 후 commit
 - **깃헙 액션 코드 검증 자동화** (CI)
-- **`testcontainers`** 통합테스트 (필요하면 )
+- **`testcontainers`** 통합테스트 (도커가 필요한 인프라라면 활용)
