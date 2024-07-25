@@ -17,3 +17,9 @@
 ## 테스트 시 데이터 삽입, 삭제
 - 삭제는 `@Transactional`을 사용하여 삭제.
 - 삽입은.. 논의 !
+
+## 테스트 최적화
+
+## 테스트 Application yaml
+
+## ArchUnit
