@@ -1,0 +1,28 @@
+# 🪴Branch
+
+## prod
+
+- 운영 서버
+- `prod/1.0` `prod/1.1`
+
+## dev
+
+- 개발 서버 & 테스트서버
+- prod 브랜치에서 분기
+
+## feature
+
+- 하나의 CRUD 단위로 개발
+- dev 브랜치에서 분기
+- dev 브랜치에서 이슈 발생 시 dev 브랜치에서 분기
+- 기능 개발 완료 시 dev 브랜치로 merge
+- `feature/기능명` (feature/user-board)
+- feature 기능명의 네이밍은 케밥 케이스
+- Commit 메세지: Feat, Refactor, Fix, Chore
+
+## hotfix
+
+- `dev`브랜치에서 이슈 발생 시 분기
+- 이슈 해결 시 dev 브랜치, prod의 다음 버전에 merge
+    - 현재 운영이 `prod/1.0`이고, `hotfix/1.0` 에서 해결한 경우 prod의 다음버전인  `prod/1.1` 에 merge
+- `hotfix/1.0` `hotfix/1.1` ...
