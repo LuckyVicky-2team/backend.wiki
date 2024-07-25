@@ -5,3 +5,11 @@
 
 ### Convention
 - [Git Convention](https://github.com/LuckyVicky-2team/backend/wiki/Git-Convention)
+- [Test Convention](https://github.com/LuckyVicky-2team/backend/wiki/Test-Convention)
+- [Code Convention](https://github.com/LuckyVicky-2team/backend/wiki/Code-Convention)
+
+### Architecture
+- [Package 구조](https://github.com/LuckyVicky-2team/backend/wiki/Package-%EA%B5%AC%EC%A1%B0)
+
+### Code
+- [코드 버전관리 팁](https://github.com/LuckyVicky-2team/backend/wiki/%EC%BD%94%EB%93%9C-%EB%B2%84%EC%A0%84%EA%B4%80%EB%A6%AC-%ED%8C%81)
