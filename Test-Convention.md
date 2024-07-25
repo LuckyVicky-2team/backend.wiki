@@ -1,3 +1,6 @@
+## 테스트 커버리지
+- **`jacoco` 테스트 커버리지** 70% (고려, 낮추거나 높일 수도 있음)
+
 ## 테스트 코드 범위
 
 - 단위테스트 → SpringBootApp X , Mocking (Mockito, Fake 등)
