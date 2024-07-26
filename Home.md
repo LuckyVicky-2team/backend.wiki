@@ -13,3 +13,4 @@
 
 ### Code
 - [코드 버전관리 팁](https://github.com/LuckyVicky-2team/backend/wiki/%EC%BD%94%EB%93%9C-%EB%B2%84%EC%A0%84%EA%B4%80%EB%A6%AC-%ED%8C%81)
+- [오브젝트 매핑](https://github.com/LuckyVicky-2team/backend/wiki/Object-Mapping)
