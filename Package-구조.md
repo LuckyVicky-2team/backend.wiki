@@ -21,7 +21,7 @@ src/main/java
         │   ├── repository
         │   ├── controller
         │   │   └── dto
-        │   │       └── Controller
+        │   │   Controller
         │   ├── service
         │   │   └── Service
         │   └── config
