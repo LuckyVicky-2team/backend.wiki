@@ -5,7 +5,7 @@
     //build.gradle
     spotless {
         java {
-            googleJavaFormat()
+            naverJavaFormat()
             removeUnusedImports()
             trimTrailingWhitespace()
             endWithNewline()
