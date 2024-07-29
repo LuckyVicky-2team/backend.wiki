@@ -34,7 +34,7 @@
 ### Dto
 - Request => ***Request ( 도메인 + CRUD + Request)
 - Response => ***Response ( 도메인 + 기능(알아서 잘..) + Response)
-- Dto => ***Response
+- Dto => ***Dto
 ### Repository
 - JpaRepository => 도메인 + Repository
 - QueryDSL => 도메인 + Dsl + Repository + Impl
