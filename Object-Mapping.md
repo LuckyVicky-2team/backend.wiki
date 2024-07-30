@@ -7,5 +7,4 @@ User → Dto(Response)
 ### Response
 Request → User (Create).  
 #### Projection 필요 시
-Dto → User → Dto(Response) ← 비즈니스 로직 O.  
-Dto → Dto(Response) ← 비즈니스 로직 X.  
+Dto → User → Dto(Response)
