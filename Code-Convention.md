@@ -10,13 +10,18 @@
 ### Controller
 - ***ControllerV1 
 - 하나의 기능과 일치하게 만들기
+
 ### Service
 - ***ServiceV1 (구체클래스)
 - ***UseCaseV1 (인터페이스)
+
 ### Dto
-- Request => ***Request ( 도메인 + CRUD + Request)
-- Response => ***Response ( 도메인 + 기능(알아서 잘..) + Response)
-- Dto => ***Dto
+- Request => ***Request
+   - 도메인 + CRUD + Request
+- Response => ***Response
+   - 도메인 + 기능 + Response
+- Projection => ***Projection
+
 ### Repository
 - JpaRepository => 도메인 + Repository
 - QueryDSL => 도메인 + Dsl + Repository + Impl
