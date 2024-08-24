@@ -1,4 +1,5 @@
 ## 🕸️Package
+`(file)` 은 패키지명과 네이밍을 통일하는 의미 입니다.
 
 ```
 src/main/java
@@ -19,15 +20,14 @@ src/main/java
         │   ├── entity
         │   │   └── enums
         │   ├── repository
-        │   │   └── projection
-        │   │   └── response
+        │   │   └── projection(file)
         │   │   └── Repository(file)
         │   ├── controller
         │   │   └── request
         │   │   └── Controller(file)
         │   ├── service
-        │   │   └── Service(file) - Entity, response
         │   │   └── response
+        │   │   └── Service(file)
         │   └── config
         └── boardgame
             └── ...
