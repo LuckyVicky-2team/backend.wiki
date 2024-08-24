@@ -8,4 +8,5 @@ Request → User (Create).
 User → Dto(Response)
 #### Projection 필요 시
 - 비즈니스 로직 : Dto(Projection) → User → Dto(Response)
+   - User에 대한 역할 : User 도메인 내에 비즈니스 로직을 사용하기 위함
 - 비즈니스 로직 없을 시 : Dto(Projection) -> Dto(Response)
