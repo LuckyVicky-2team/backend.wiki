@@ -16,14 +16,18 @@ src/main/java
     │   └── jwt
     └── domain
         ├── user
-        │   ├── enum
         │   ├── entity
+        │   │   └── enums
         │   ├── repository
+        │   │   └── projection
+        │   │   └── response
+        │   │   └── Repository(file)
         │   ├── controller
-        │   │   └── dto
-        │   │   Controller
+        │   │   └── request
+        │   │   └── Controller(file)
         │   ├── service
-        │   │   └── Service
+        │   │   └── Service(file) - Entity, response
+        │   │   └── response
         │   └── config
         └── boardgame
             └── ...
