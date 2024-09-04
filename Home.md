@@ -1,4 +1,4 @@
-럭키비키 2팀 보고 프로젝트 위키입니다!
+## 🎲럭키비키 팀의 보고!(BoardGo)프로젝트 Wiki
 
 ### 역할 분담
 - [역할 분담](https://github.com/LuckyVicky-2team/backend/wiki/%EC%97%AD%ED%95%A0-%EB%B6%84%EB%8B%B4)
