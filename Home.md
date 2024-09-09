@@ -7,9 +7,11 @@
 - [Submodule 초기 설정 방법](https://github.com/LuckyVicky-2team/backend/wiki/Submodule-%EC%B4%88%EA%B8%B0-%EC%84%A4%EC%A0%95-%EB%B0%A9%EB%B2%95)
 
 ### Convention
-- [Git Convention](https://github.com/LuckyVicky-2team/backend/wiki/Git-Convention)
+- [🪴Branch Convention](https://github.com/LuckyVicky-2team/backend/wiki/Branch-Convention)
+- [📝Commit Convention](https://github.com/LuckyVicky-2team/backend/wiki/Commit-Convention)
 - [Test Convention](https://github.com/LuckyVicky-2team/backend/wiki/Test-Convention)
 - [Code Convention](https://github.com/LuckyVicky-2team/backend/wiki/Code-Convention)
+
 
 ### Architecture
 - [Package 구조](https://github.com/LuckyVicky-2team/backend/wiki/Package-%EA%B5%AC%EC%A1%B0)
