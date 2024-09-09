@@ -3,12 +3,13 @@
 ## prod
 
 - 운영 서버
-- `prod/1.0` `prod/1.1`
+- `prod/1.0` `prod/2.1`
 
 ## dev
 
 - 개발 서버 & 테스트서버
 - prod 브랜치에서 분기
+- prod 브랜치에서 hoxfix 발생 후 prod에 merge 됐을 경우, `prod > dev` pull 동기화
 
 ## feature
 
