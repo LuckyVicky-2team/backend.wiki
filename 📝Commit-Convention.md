@@ -1,5 +1,3 @@
-# 📝Commit 메세지
-
 - **commit 시 단일 책임 원칙(SRP)** 지키기
 - 기능 단위로 commit
     - Service 계층의 회원생성 기능 개발 시 commit
