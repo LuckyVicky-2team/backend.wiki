@@ -18,7 +18,6 @@
 - 기능 개발 완료 시 `dev` 브랜치로 merge
 - `feature/기능명` (feature/user-board)
    - feature 기능명의 네이밍은 케밥 케이스
-- Commit 메세지: Feat, Refactor, Fix, Chore
 
 ## fix
 - `dev` 브랜치에서 이슈 발생 시 `dev` 브랜치에서 분기
